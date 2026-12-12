@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "updated": "2026-12-12",
+  "default_channel": "ua_rockets",
+  "base_url": "https://t.me/s/",
+  "patterns": {
+    "message_start": "<div class=\"tgme_widget_message[^\"]*\"[^>]*data-post=\"[^/\"]+/(\\d+)\"",
+    "message_end_lookahead": "<div class=\"tgme_widget_message[^\"]*\"[^>]*data-post=",
+    "text": "<div class=\"tgme_widget_message_text js-message_text\"[^>]*>(.*?)</div>",
+    "reply_href": "tgme_widget_message_reply[^>]*href=\"[^\"]*?/(\\d+)\"",
+    "time": "<time[^>]*datetime=\"([^\"]+)\"",
+    "br": "<br\\s*/?>",
+    "strip_tags": "<[^>]+>"
+  }
+}
